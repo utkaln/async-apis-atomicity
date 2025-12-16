@@ -1,0 +1,7 @@
+# Copy this file to terraform.tfvars and customize values
+
+aws_region          = "us-east-1"
+environment         = "dev"
+dynamodb_table_name = "async-transaction-processing-dev"
+enable_pitr         = true
+# kms_key_arn       = "arn:aws:kms:us-east-1:123456789012:key/12345678-1234-1234-1234-123456789012"
